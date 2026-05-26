@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "spend-overview",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["--yes", "http-server", "/Users/saurabh.s/Documents/Cleo Design/Cleo", "-p", "5173", "-c-1", "--silent"],
+      "port": 5173
+    }
+  ]
+}
